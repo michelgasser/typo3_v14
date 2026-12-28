@@ -1,0 +1,1 @@
+obj.content < styles.content.get

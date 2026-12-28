@@ -1,0 +1,475 @@
+* { text-shadow: none !important; }
+a { text-decoration: none !important; }
+
+
+/*color: #003399;*/ /*blau neu*/
+/*color: #6699ff;*/ /*hell blau neu*/
+/*color: #ff9900;*/ /*orange neu*/
+/*color: #ff1493;*/ /*pink neu*/
+/*color: #ffff00;*/ /*gelb neu*/
+
+/*
+screen-sm-min >= 768px
+screen-xs-max <  768px
+screen-md-min >= 922px
+screen-sm-max <  922px
+screen-lg-min >= 1200px
+screen-md-max <  1200px
+*/
+
+html, body{
+  padding-top: 0px;
+  margin: 0;
+  height: 100%;
+  font-family: calibri, verdana, arial, sans-serif;
+  font-size: 13px;
+  line-height: 18px;
+  background-color: #ffffff;
+  /*padding-bottom: 20px;*/
+
+  background: url(/fileadmin/sites/bewerbungsfit_test/images/dossiers_2e_scharf.jpg) no-repeat center center fixed;
+  
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+}
+/* Small devices (tablets, 768px and up) */
+/*@media (max-width: @screen-sm-max) {*/
+@media (max-width: 767px) {
+  html, body {
+    background: unset;
+  }
+}
+/* ======================================================================================= */
+/* START: NAV */
+/* ======================================================================================= */
+
+/* ======================================================================================= */
+/* START: BOOTSTRAP NAVBAR ohne JavaScript */
+/* ======================================================================================= */
+
+#navbar-toggle-cbox {
+  display:none;
+}
+#navbar-toggle-cbox:checked ~ .collapse {
+  display: block;
+}
+
+/* ======================================================================================= */
+/* END: BOOTSTRAP NAVBAR ohne JavaScript */
+/* ======================================================================================= */
+
+
+/* ======================================================================================= */
+/* START: NAVBAR */
+/* ======================================================================================= */
+
+.navbar {
+  background: url(/fileadmin/sites/bewerbungsfit_test/images/farbe-weiss-65.png);
+  border-top: 2px solid #6699ff;
+  border-bottom: 2px solid #6699ff;
+  
+  margin-top: 20px;
+}
+/* Medium devices (desktops, 992px and up) */
+/*@media (max-width: @screen-md-max) {*/
+@media (max-width: 992px) {
+  .navbar {
+    background: #ffffff;
+  }
+}
+.navbar-nav > li > a {
+  line-height: 25px;
+}
+.navbar-inverse .navbar-toggle {
+  border-color: #6699ff;
+}
+.navbar-toggle {
+  /*border: 2px solid transparent;*/
+  border: 2px solid #ffffff;
+}
+.navbar-inverse .navbar-toggle:hover,
+.navbar-inverse .navbar-toggle:focus
+{
+  background-color: #cc0066;
+}
+.navbar-inverse .navbar-toggle:active
+{
+  background-color: #ffffff;
+}
+.navbar-inverse .navbar-toggle .icon-bar {
+  background-color: #6699ff;
+}
+
+.font_black {
+  font-weight: 400;
+  color: #000000;
+}
+
+/* ======================================================================================= */
+/* END: NAVBAR */
+/* ======================================================================================= */
+
+
+/* ======================================================================================= */
+/* START: NAVBAR LOGO */
+/* ======================================================================================= */
+
+a.navbar-brand {
+  font-size: 38px;
+  font-weight: 600;
+}
+/* Small devices (tablets, 768px and up) */
+/*@media (min-width: @screen-sm-min) {*/
+@media (min-width: 750px) {
+  a.navbar-brand .hidden-xs,
+  a.navbar-brand .visible-lg {
+    display: inline!important;
+    font-size: 28px;
+    font-weight: 400;
+  }
+}
+/* Medium devices (desktops, 992px and up) */
+/*@media (max-width: @screen-md-max) {*/
+@media (max-width: 992px) {
+  a.navbar-brand .hidden-xs,
+  a.navbar-brand .visible-lg {
+    display: none!important;
+    font-size: 28px;
+    font-weight: 400;
+  }
+}
+
+/* ======================================================================================= */
+/* END: NAVBAR LOGO */
+/* ======================================================================================= */
+
+
+/* ======================================================================================= */
+/* START: MENU BIG */
+/* ======================================================================================= */
+
+.nav.big li {
+  line-height: 15px;
+}
+.nav.big li a {
+  
+  font-family: calibri, verdana, arial, sans-serif;
+  font-style: normal;
+  font-size: 15px;
+  font-weight: 800;
+  
+  color: #000000;
+  /*height: 100%;*/
+  background-color: transparent;
+}
+
+/*color: #003399;*/ /*blau neu*/
+/*color: #6699ff;*/ /*hell blau neu*/
+/*color: #ff9900;*/ /*orange neu*/
+/*color: #cc0066;*/ /*pink neu*/
+/*color: #ffff00;*/ /*gelb neu*/
+.nav.big li.active > a {
+  color: #000000;
+}
+.nav.big li.home.active > a {
+  background-color: #83c3ff;
+}
+.nav.big li.angebot.active > a {
+  background-color: #ff9900;
+}
+.nav.big li.preise.active > a {
+  background-color: #ff1493;
+}
+.nav.big li.kontakt.active > a {
+  background-color: #ffff00;
+}
+.nav.big li.referenzen.active > a {
+  /*background-color: #83c3ff;*/
+  background: url(/fileadmin/sites/bewerbungsfit_test/images/farbe-blau-50.png);
+}
+
+.nav.big:hover li a,
+.nav.big:hover li.active a {
+  color: #000000;
+  /*color: #003399;*/
+  background-color: transparent;
+}
+.nav.big:hover li:hover a,
+.nav.big:hover li a:hover {
+  color: #000000;
+  /*color: #003399;*/
+}
+.nav.big:hover li.home:hover a,
+.nav.big:hover li.home a:hover {
+  background-color: #83c3ff;
+}
+.nav.big:hover li.angebot:hover a,
+.nav.big:hover li.angebot a:hover {
+  background-color: #ff9900;
+}
+.nav.big:hover li.preise:hover a,
+.nav.big:hover li.preise a:hover {
+  background-color: #ff1493;
+}
+.nav.big:hover li.kontakt:hover a,
+.nav.big:hover li.kontakt a:hover {
+  background-color: #ffff00;
+}
+.nav.big:hover li.referenzen:hover a,
+.nav.big:hover li.referenzen a:hover {
+  background: url(/fileadmin/sites/bewerbungsfit_test/images/farbe-blau-50.png);
+}
+.nav.big li a span {
+  text-transform: uppercase;
+}
+
+/* ======================================================================================= */
+/* END: MENU BIG */
+/* ======================================================================================= */
+
+/* ======================================================================================= */
+/* END: NAV */
+/* ======================================================================================= */
+
+
+/* ======================================================================================= */
+/* START: CONTAINER */
+/* ======================================================================================= */
+
+
+/* Wrapper for page content to push down footer */
+.mycontent {
+  padding-top: 140px;
+  
+  min-height: 100%;
+  height: auto !important;
+  /*height: 100%;*/
+  /* Negative indent footer by its height */
+  /*margin: 0 auto -20px;*/
+  margin: 0 auto;
+  /* Pad bottom by footer height */
+  /*padding: 0 0 100px;*/
+  
+  background: white;
+  border: none;
+}
+.container .textpic-intext-left-nowrap {
+  width: 100%;
+  overflow: auto;
+  /*margin-left: 10px;*/
+  /*padding-right: 10px;*/
+  margin-bottom: 20px;
+  padding-left: unset;
+  padding-right: unset;
+}
+
+
+@media (min-width: 992px) {
+  .container {
+    max-width: 970px;
+  }
+  .mycontent {
+    max-width: 970px;
+  }
+  .mycontent .textpic-intext-left-nowrap {
+    margin-left: 10px;
+    padding-right: 10px;
+  }
+}
+
+.bodytext {
+  /*display: block;*/
+  /*float: left;*/
+  padding-left: unset;
+}
+
+/*
+screen-sm-min >= 768px
+screen-xs-max <  768px
+screen-md-min >= 922px
+screen-sm-max <  922px
+screen-lg-min >= 1200px
+screen-md-max <  1200px
+*/
+
+
+/* Small devices (tablets, 768px and up) */
+/*@media (max-width: @screen-xs-max) {*/
+@media (max-width: 767px) {
+  .gallery {
+	/*width: 100%;*/
+    width: 200px;
+  }
+}
+/* Small devices (tablets, 768px and up) and Medium devices (desktops, 992px and up) */
+/*@media (min-width: @screen-sm-min) and (max-width: @screen-sm-max) {*/
+@media (min-width: 768px) and (max-width: 922px) {
+  .gallery {
+    width: 250px;
+  }
+}
+/*
+screen-sm-min >= 768px
+screen-xs-max <  768px
+screen-md-min >= 922px
+screen-sm-max <  922px
+screen-lg-min >= 1200px
+screen-md-max <  1200px
+*/
+/*figure img.image-embed-item {*/
+figure img {
+  float: left;
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  margin-right: 10px;
+}
+/*@media (max-width: @screen-sm-max) {*/
+@media (max-width: 768px) {
+  figure img {
+    float: unset;
+  }
+}
+
+
+h1, .h1,
+.table thead tr td,
+header h2 {
+  font-family: calibri, verdana, arial, sans-serif;
+  line-height: 1;
+  font-size: 25px;
+  font-weight: 800;
+  margin-top: 0px;
+  margin-bottom: 25px;
+}
+h2, .h2 {
+  font-family: calibri, verdana, arial, sans-serif;
+  line-height: 1;
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 0px;
+  margin-bottom: 20px;
+}
+h3, .h3 {
+  font-family: calibri, verdana, arial, sans-serif;
+  line-height: 1;
+  font-size: 18px;
+  font-weight: 400;
+  margin-top: 0px;
+  margin-bottom: 15px;
+}
+h4, .h4 {
+  font-family: calibri, verdana, arial, sans-serif;
+  line-height: 1;
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 0px;
+  margin-bottom: 10px;
+}
+/*
+h5, .h5 {
+  font-family: calibri, verdana, arial, sans-serif;
+  line-height: 1;
+  font-size: 18px;
+  font-weight: 400;
+  margin-top: 0px;
+  margin-bottom: 10px;
+}
+h6, .h6 {
+  font-family: calibri, verdana, arial, sans-serif;
+  line-height: 1;
+  font-size: 18px;
+  font-weight: 400;
+  margin-top: 0px;
+  margin-bottom: 10px;
+}
+*/
+
+p,
+section p,
+section div p,
+.table tbody tr td,
+.dl-horizontal dt,
+.dl-horizontal dd {
+  font-family: calibri, verdana, arial, sans-serif;
+  line-height: 1.5;
+  font-size: 18px;
+}
+.table tbody tr td.one {
+  width: 300px;
+}
+.table tbody tr td.two {
+  width: 200px;
+}
+.table tbody tr td.three {
+  width: 100px;
+}
+.dl-horizontal dt {
+  width: auto;
+}
+.dl-horizontal dd {
+  margin-left: 100px;
+}
+
+/*
+section div h1 {
+  font-family: calibri, verdana, arial, sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  text-transform: uppercase;
+} 
+*/
+
+.stern {
+  font-family: calibri, verdana, arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.5em;
+  text-align: right;
+  width:  100%;
+  padding-right: 10px;
+}
+
+/* ======================================================================================= */
+/* END: CONTAINER */
+/* ======================================================================================= */
+
+
+/* ======================================================================================= */
+/* START: FOOTER */
+/* ======================================================================================= */
+/*
+    <footer class="footer">
+      <div class="container myfooter">
+        <p class="text-muted">
+*/
+
+/* Set the fixed height of the footer here */
+#footer {
+  height: 20px;
+  background-color: transparent;
+  border: none;
+}
+#footer .container {
+  /*background: url(/fileadmin/sites/bewerbungsfit_test/images/farbe-weiss-65.png);*/
+  background-color: white;
+  border: none;
+  /*width: 950px;*/
+}
+.footer {
+  width: 100%;
+  
+  /* Set the fixed height of the footer here */
+  height: 60px;
+}
+.myfooter
+{
+  font-family: calibri, verdana, arial, sans-serif;
+  padding: 18px 25px 10px 25px;
+  background: white;
+}
+
+/* ======================================================================================= */
+/* END: FOOTER */
+/* ======================================================================================= */

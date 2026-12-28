@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<T3locallang>
+  <meta type="array">
+    <description>Language labels for Store Uploaded Files Form</description>
+  </meta>
+  <data type="array">
+    <languageKey index="default" type="array">
+      
+      <!--label index="label_fieldset">Store Uploaded Files Form</label-->
+      <!--label index="name">Vorname / Name</label-->
+      
+      <label index="name">Name</label>
+      <label index="firma">Institution / Firma</label>
+      <label index="fachbereich">Disziplin / Fachbereich</label>
+      <label index="email">E-Mail-Adresse</label>
+      
+      <label index="label_confirm_email">Confirm-E-Mail</label>
+      
+      <label index="anfrage">Anfrage</label>
+      <label index="anfrage_1">Korrektorat</label>
+      <label index="anfrage_2">Lektorat</label>
+      <label index="anfrage_3">Übersetzung</label>
+      <label index="anfrage_4">Sprachberatung</label>
+      <label index="anfrage_5">Schreibcoaching</label>
+      <label index="anfrage_6">Tarifliste</label>
+      <label index="anfrage_7">andere</label>
+      
+      <label index="seiten">Anzahl Seiten</label>
+      <label index="seiten_1">&lt; 10 Seiten</label>
+      <label index="seiten_1f">weniger als 10 Seiten</label>
+      <label index="seiten_2">&lt; 20 Seiten</label>
+      <label index="seiten_2f">weniger als 20 Seiten</label>
+      <label index="seiten_3">&lt; 50 Seiten</label>
+      <label index="seiten_3f">weniger als 50 Seiten</label>
+      <label index="seiten_4">&lt; 100 Seiten</label>
+      <label index="seiten_4f"> 100 Seiten</label>
+      <label index="seiten_5">&gt; 100 Seiten</label>
+      <label index="seiten_5f">mehr als 100 Seiten</label>
+      <label index="seiten_6">&gt; 200 Seiten</label>
+      <label index="seiten_6f">mehr als 200 Seiten</label>
+
+      <label index="message">Bemerkungen</label>
+      
+      <label index="file">Dokument</label>
+      <label index="uploadedFiles">Folgende Dokumente wurden hochgeladen:</label>
+      <label index="uploadedFiles_count">Dokumente hochgeladen:</label>
+      <label index="maxSize">Max. Dokumentgrösse: </label>
+      <label index="submit_reload">Dokument jetzt hochladen</label>
+
+      <label index="submit">Absenden</label>
+      
+      <label index="gesendet">Besten Dank für Ihr Interesse.</label>
+      <label index="gesendet_info">Ihre Anfrage wird so schnell wie möglich bearbeitet.</label>
+      
+      <label index="user_email_subject">Ihre Anfrage</label>
+      <label index="user_email_greetings">Guten Tag</label>
+      <label index="user_email_text">Vielen Dank für Ihr Interesse! Ihre Anfrage ist angekommen und wird momentan bearbeitet. «textuell» wird sich so bald wie möglich mit Ihnen in Verbindung setzen.</label>
+      <label index="user_email_footer">Mit besten Grüssen</label>
+      <label index="user_email_textuell">Jonna Truniger</label>
+      
+      <label index="admin_email_subject">Kontaktaufnahme</label>
+      <label index="admin_email_greetings">Hoi Jonna</label>
+      <label index="admin_email_text">Du hast wieder einen neuen Auftrag erhalten! :)</label>
+      <label index="admin_email_footer">Viel Spass mit diesem Auftrag wünscht dir die virtuelle Jonna</label>
+      <label index="admin_email_textuell">virt. lic. phil. Jonna Eline Truniger</label>
+      
+      
+      <label index="error_occurred">Bitte ergänzen Sie die fehlenden Informationen</label>
+
+      <label index="error_file_fileAllowedTypes">Folgende Dokumenttypen sind erlaubt: ###allowedTypes###.&lt;br /&gt;</label>
+      <label index="error_file_fileMaxSize">Ihr Dokument ist zu gross. Max. Dokumentgrösse ist 5MB.&lt;br /&gt;</label>      
+      <label index="error_file_fileMaxCount">Sie können maximal ###maxCount### Dokumente hochladen.&lt;br /&gt;</label>
+      <label index="error_dokument_minLength">Ihr Dokument ist zu klein</label>
+      <label index="error_dokument_maxLength">Ihr Dokument ist zu gross</label>
+    </languageKey>
+  </data>
+</T3locallang>

@@ -1,0 +1,521 @@
+<!-- ###master_input### -->
+<div class="form-group ###fieldname###">
+  <label for="###fieldname###" class="###fieldname######is_error_###fieldname######">###LLL:###fieldname######</label>
+  <input type="text" class="form-control" id="###fieldname###" name="###formValuesPrefix###[###fieldname###]" value="###value_###fieldname######" placeholder="###LLL:###fieldname######">
+</div>
+<!-- ###master_input### -->
+
+<!-- ###master_textarea### -->
+<div class="form-group ###fieldname###">
+  <label for="###fieldname###" class="###fieldname######is_error_###fieldname######">###LLL:###fieldname######</label>
+  <textarea name="###formValuesPrefix###[###fieldname###]" id="###fieldname###" class="form-control" rows="3">###value_###fieldname######</textarea>
+</div>
+<!-- ###master_textarea### -->
+
+<!-- ###master_input_ajax### -->
+<!--
+###error_###fieldname######
+<div class="type-text ajax">
+  <label for="###fieldname###">###LLL:###fieldname###### ###required_###fieldname######</label>
+  <input type="text" size="20" id="###fieldname###" name="###formValuesPrefix###[###fieldname###]" value="###value_###fieldname######"/>
+  ###validate_###fieldname######
+</div>
+-->
+<!-- ###master_input_ajax### -->
+
+<!-- ###master_textarea_ajax### -->
+<!--
+###error_###fieldname######    
+<div class="type-text ajax">
+  <label for="###fieldname###">###LLL:###fieldname###### ###required_###fieldname######</label>
+  <textarea rows="3" cols="30" id="###fieldname###" name="###formValuesPrefix###[###fieldname###]">###value_###fieldname######</textarea>
+  ###validate_###fieldname######
+</div>
+-->
+<!-- ###master_textarea_ajax### -->
+
+
+<!-- ###master_position### -->
+<!--
+###error_position###    
+<div class="type-text">
+  <label for="position" ###is_error_position###>###LLL:position### ###required_position###</label>
+  <select id="position" name="###formValuesPrefix###[position]" class="select">
+    <option value="">---</option>
+    <option value="###LLL:job_1###" ###selected_position_###LLL:job_1######>###LLL:job_1###</option>
+    <option value="###LLL:job_2###" ###selected_position_###LLL:job_2######>###LLL:job_2###</option>
+    <option value="###LLL:job_3###" ###selected_position_###LLL:job_3######>###LLL:job_3###</option>
+  </select>
+  ###validate_position###
+</div>
+-->
+<!-- ###master_position### -->
+
+<!-- ###master_contact-type### -->
+<!--
+###error_contact-type###    
+<div class="type-check">
+  <label for="contact-type-private" ###is_error_contact-type###>###LLL:contact-type### ###required_contact-type###</label>
+  <div>
+    <input type="radio" id="contact-type-private" name="###formValuesPrefix###[contact-type]" value="###LLL:contact-type.private###" ###checked_contact-type_###LLL:contact-type.private###### />
+    <label for="contact-type-private">###LLL:contact-type.private###</label>
+  </div>
+  <div>
+    <input type="radio" id="contact-type-commercial" name="###formValuesPrefix###[contact-type]" value="###LLL:contact-type.commercial###" ###checked_contact-type_###LLL:contact-type.commercial###### />
+    <label for="contact-type-commercial">###LLL:contact-type.commercial###</label>
+  </div>
+</div>
+-->
+<!-- ###master_contact-type### -->
+
+<!-- ###master_file1### -->
+<!--
+###error_###fieldname######
+<div class="type-text type-file">
+  <label for="###fieldname###" ###is_error_###fieldname######>###LLL:###fieldname###### ###required_###fieldname######</label>
+  <input type="file" id="###fieldname###" name="###formValuesPrefix###[###fieldname###]" value="###value_###fieldname######" />
+  <input type="submit" ###submit_reload### class="button submit" value="###LLL:submit_reload###" />
+</div>
+<div class="type-text">
+  <div class="fileupload-info">
+    <span class="label">###LLL:allowedTypes###</span> <span class="info">######fieldname###_allowedTypes###</span><br>
+    <span class="label">###LLL:maxSize###</span> <span class="info">######fieldname###_maxSize###</span><br>
+    <span class="label">###LLL:uploadedFiles_count###</span> <span class="info">######fieldname###_fileCount### / ######fieldname###_maxCount###</span>
+  </div>
+</div>
+######fieldname###_uploadedFiles###
+-->
+<!-- ###master_file1### -->
+
+<!-- ###master_file### -->
+<div class="form-group ###fieldname###">
+  <label for="###fieldname###" class="###fieldname######is_error_###fieldname######">###LLL:###fieldname###### (######fieldname###_allowedTypes###)</label>
+  <input type="file" id="###fieldname###" class="btn btn-default btn-xs" name="###formValuesPrefix###[###fieldname###]" value="###value_###fieldname######" />
+  <button type="submit" ###submit_reload### class="button submit btn btn-default btn-xs">###LLL:submit_reload###</button>
+  <p class="help-block">###LLL:maxSize###  ######fieldname###_maxSize###<br />###LLL:uploadedFiles_count###  ######fieldname###_fileCount### / ######fieldname###_maxCount###</p>
+######fieldname###_uploadedFiles###
+###error_###fieldname######
+</div>
+<!-- ###master_file### -->
+
+
+<!-- ###master_basicfile### -->
+<!--
+###error_###fieldname######
+<div class="type-text type-file">
+  <label for="###fieldname###" ###is_error_###fieldname######>###LLL:###fieldname###### ###required_###fieldname######</label>
+  <input type="file" id="###fieldname###" name="###formValuesPrefix###[###fieldname###]" value="###value_###fieldname######" />
+</div>
+<div class="type-text">
+  <div class="fileupload-info">
+    <span class="label">###LLL:allowedTypes###</span> <span class="info">######fieldname###_allowedTypes###</span>
+    <span class="label">###LLL:maxSize###</span> <span class="info">######fieldname###_maxSize###</span>
+  </div>
+</div>
+-->
+<!-- ###master_basicfile### -->
+
+<!-- ###master_checkbox1### -->
+<div class="form-group">
+  <label for="###fieldname###" class="###fieldname######is_error_###fieldname######">###LLL:###fieldname######</label>
+  <div class="checkbox">
+    <label>
+      <input type="checkbox" id="###fieldname###" name="###formValuesPrefix###[###fieldname###][]" value="###LLL:###fieldname###_1###" ###checked_###fieldname###_###LLL:###fieldname###_1###### />
+      ###LLL:###fieldname###_1###
+    </label>
+  </div>
+  <div class="checkbox disabled">
+    <label>
+      <input type="checkbox" id="###fieldname###" name="###formValuesPrefix###[###fieldname###][]" value="###LLL:###fieldname###_2###" ###checked_###fieldname###_###LLL:###fieldname###_2###### />
+      ###LLL:###fieldname###_2###
+    </label>
+  </div>
+  <div class="checkbox disabled">
+    <label>
+      <input type="checkbox" id="###fieldname###" name="###formValuesPrefix###[###fieldname###][]" value="###LLL:###fieldname###_3###" ###checked_###fieldname###_###LLL:###fieldname###_3###### />
+      ###LLL:###fieldname###_3###
+    </label>
+  </div>
+  <div class="checkbox disabled">
+    <label>
+      <input type="checkbox" id="###fieldname###" name="###formValuesPrefix###[###fieldname###][]" value="###LLL:###fieldname###_4###" ###checked_###fieldname###_###LLL:###fieldname###_4###### />
+      ###LLL:###fieldname###_4###
+    </label>
+  </div>
+  <div class="checkbox disabled">
+    <label>
+      <input type="checkbox" id="###fieldname###" name="###formValuesPrefix###[###fieldname###][]" value="###LLL:###fieldname###_5###" ###checked_###fieldname###_###LLL:###fieldname###_5###### />
+      ###LLL:###fieldname###_5###
+    </label>
+  </div>
+  <div class="checkbox disabled">
+    <label>
+      <input type="checkbox" id="###fieldname###" name="###formValuesPrefix###[###fieldname###][]" value="###LLL:###fieldname###_6###" ###checked_###fieldname###_###LLL:###fieldname###_6###### />
+      ###LLL:###fieldname###_6###
+    </label>
+  </div>
+  <div class="checkbox disabled">
+    <label>
+      <input type="checkbox" id="###fieldname###" name="###formValuesPrefix###[###fieldname###][]" value="###LLL:###fieldname###_7###" ###checked_###fieldname###_###LLL:###fieldname###_7###### />
+      ###LLL:###fieldname###_7###
+    </label>
+  </div>
+</div>
+<!-- ###master_checkbox1### -->
+
+<!-- ###master_checkbox2### -->
+<!--
+<dt class="type-check"><label for="###fieldname###" class="###fieldname######is_error_###fieldname######">###LLL:###fieldname######</label></dt>
+<dd>
+  <input type="checkbox" id="###fieldname###" name="###formValuesPrefix###[###fieldname###]" value="###LLL:###fieldname###_1###" ###checked_###fieldname###_1### />
+  <span>###LLL:###fieldname###_1###</span><br>
+  <input type="checkbox" id="###fieldname###" name="###formValuesPrefix###[###fieldname###]" value="###LLL:###fieldname###_2###" ###checked_###fieldname###_2### />
+  <span>###LLL:###fieldname###_2###</span><br>
+  <input type="checkbox" id="###fieldname###" name="###formValuesPrefix###[###fieldname###]" value="###LLL:###fieldname###_3###" ###checked_###fieldname###_3### />
+  <span>###LLL:###fieldname###_3###</span><br>
+  <input type="checkbox" id="###fieldname###" name="###formValuesPrefix###[###fieldname###]" value="###LLL:###fieldname###_4###" ###checked_###fieldname###_4### />
+  <span>###LLL:###fieldname###_4###</span>
+</div>
+-->
+<!-- ###master_checkbox2### -->
+
+<!-- ###master_radio1### -->
+<div class="form-group">
+  <label for="###fieldname###" class="###fieldname######is_error_###fieldname######">###LLL:###fieldname######</label>
+  <div class="radio">
+    <label>
+      <input type="radio" id="###fieldname###" name="###formValuesPrefix###[###fieldname###]" value="###LLL:###fieldname###_1f###" ###checked_###fieldname###_###LLL:###fieldname###_1f###### />
+      ###LLL:###fieldname###_1###
+    </label>
+  </div>
+  <div class="radio">
+    <label>
+      <input type="radio" id="###fieldname###" name="###formValuesPrefix###[###fieldname###]" value="###LLL:###fieldname###_2f###" ###checked_###fieldname###_###LLL:###fieldname###_2f###### />
+      ###LLL:###fieldname###_2###
+    </label>
+  </div>
+  <div class="radio">
+    <label>
+      <input type="radio" id="###fieldname###" name="###formValuesPrefix###[###fieldname###]" value="###LLL:###fieldname###_3f###" ###checked_###fieldname###_###LLL:###fieldname###_3f###### />
+      ###LLL:###fieldname###_3###
+    </label>
+  </div>
+  <div class="radio">
+    <label>
+      <input type="radio" id="###fieldname###" name="###formValuesPrefix###[###fieldname###]" value="###LLL:###fieldname###_4f###" ###checked_###fieldname###_###LLL:###fieldname###_4f###### />
+      ###LLL:###fieldname###_4###
+    </label>
+  </div>
+  <div class="radio">
+    <label>
+      <input type="radio" id="###fieldname###" name="###formValuesPrefix###[###fieldname###]" value="###LLL:###fieldname###_5f###" ###checked_###fieldname###_###LLL:###fieldname###_5f###### />
+      ###LLL:###fieldname###_5###
+    </label>
+  </div>
+  <div class="radio">
+    <label>
+      <input type="radio" id="###fieldname###" name="###formValuesPrefix###[###fieldname###]" value="###LLL:###fieldname###_6f###" ###checked_###fieldname###_###LLL:###fieldname###_6f###### />
+      ###LLL:###fieldname###_6###
+    </label>
+  </div>
+</div>
+<!-- ###master_radio1### -->
+
+<!-- ###master_spamprotection-captcha### -->
+<!--
+<div class="type-text">
+###error_captchafield###
+  <label>###LLL:captcha### ###required_captchafield###</label>
+  <div class="captcha">  
+    ###CAPTCHA###
+    <input type="text" name="###formValuesPrefix###[captchafield]" />
+  </div>
+</div>
+-->
+<!-- ###master_spamprotection-captcha### -->
+
+<!-- ###master_spamprotection-jm_recaptcha### -->
+<!--
+<div class="type-text">
+###error_recaptcha_response_field###
+  <label>###LLL:captcha### *</label>
+  <div class="recaptcha">
+    ###RECAPTCHA###
+  </div>
+</div>
+-->
+<!-- ###master_spamprotection-jm_recaptcha### -->
+
+<!-- ###master_spamprotection-sr_freecap### -->
+<!--
+<div class="type-text">
+###error_freecapfield###
+  <label>###SR_FREECAP_NOTICE### ###required_freecapfield###</label>
+  <div class="sr_freecap">
+    ###SR_FREECAP_IMAGE###
+    <div class="sr_freecap-input">
+      <input type="text" size="15" id="freecapfield" name="###formValuesPrefix###[freecapfield]" title="###SR_FREECAP_NOTICE###" value="" />
+      ###SR_FREECAP_CANT_READ###
+    </div>
+  </div>
+</div>
+-->
+<!-- ###master_spamprotection-sr_freecap### -->
+
+<!-- ###master_spamprotection-wt_calculating_captcha### -->
+<!--
+<div class="type-text">
+###error_wt_calculating_captchafield###
+  <label>###LLL:captcha### ###required_wt_calculating_captchafield###</label>
+  <div class="wt_captcha">
+    ###WT_CALCULATING_CAPTCHA###
+    <input type="text" name="###formValuesPrefix###[wt_calculating_captchafield]" />
+  </div>
+</div>
+-->
+<!-- ###master_spamprotection-wt_calculating_captcha### -->
+
+<!-- ###master_spamprotection-mathguard### -->
+<!--
+<div class="type-text">
+###error_mathguard_answer###
+  <label>###LLL:captcha### *</label>
+  <div class="mathguard">  
+    ###MATHGUARD###
+  </div>
+</div>
+-->
+<!-- ###master_spamprotection-mathguard### -->
+
+<!-- ###master_spamprotection-timecheck### -->
+<input type="hidden" name="###formValuesPrefix###[formtime]" value="###TIMESTAMP###" />
+<!-- ###master_spamprotection-timecheck### -->
+
+<!-- ###master_submit### -->
+<div class="type-button">
+  <button type="submit" ###submit_nextStep### class="button submit btn btn-default" value="###LLL:submit###">Absenden</button>
+  <!--<input type="submit" ###submit_nextStep### class="button submit" value="###LLL:submit###" />-->
+</div>
+<!-- ###master_submit### -->
+
+<!-- ###master_submit-disable### -->
+<!--
+<div class="type-button">
+  <input type="submit" ###submit_nextStep### class="button submit ###validation-status###" value="###LLL:submit###" />
+</div>
+-->
+<!-- ###master_submit-disable### -->
+
+<!-- ###master_ajax-submit### -->
+<div class="type-button">
+  ###loading_ajax-submit###
+  <input type="submit" ###submit_nextStep### class="button submit" value="###LLL:submit###" />
+  <div class="clear"></div>
+</div>
+<!-- ###master_ajax-submit### -->
+
+<!-- ###master_next### -->
+<!--
+<div class="type-button">
+  <input type="submit" ###submit_nextStep### class="button submit" value="###LLL:next###" />
+</div>
+-->
+<!-- ###master_next### -->
+
+<!-- ###master_prev### -->
+<!--
+<div class="type-button">
+  <input type="submit" ###submit_prevStep### class="button submit" value="###LLL:prev###" />
+</div>
+-->
+<!-- ###master_prev### -->
+
+<!-- ###master_form-start### -->
+<!--
+<form action="###REL_URL###" method="post" class="yform columnar" id="###fieldname###">
+  ###HIDDEN_FIELDS###
+-->
+<!-- ###master_form-start### -->
+
+<!-- ###master_multipart-form-start### -->
+<form action="###REL_URL###" method="post" class="cFORM" id="###fieldname###" enctype="multipart/form-data" >
+  ###HIDDEN_FIELDS###
+  <div class="cFORM_GLOBAL_ERROR">
+    ###is_error###
+  </div>
+<!-- ###master_multipart-form-start### -->
+
+<!-- ###master_form-end### -->
+</form>
+<!-- ###master_form-end### -->
+
+<!-- ###master_section-one_start### -->
+  <div class="cFORM_MASTER_SECTION_ONE col-lg-6 col-md-6 col-sm-6 col-xs-12">
+<!-- ###master_section-one_start### -->
+
+<!-- ###master_section-one_end### -->
+  </div>
+<!-- ###master_section-one_end### -->
+
+<!-- ###master_section-two_start### -->
+  <div class="cFORM_MASTER_SECTION_TWO col-lg-3 col-md-3 col-sm-3 col-xs-6">
+<!-- ###master_section-two_start### -->
+
+<!-- ###master_section-two_end### -->
+  </div>
+<!-- ###master_section-two_end### -->
+
+<!-- ###master_section-three_start### -->
+  <div class="cFORM_MASTER_SECTION_THREE col-lg-3 col-md-3 col-sm-3 col-xs-6">
+<!-- ###master_section-three_start### -->
+
+<!-- ###master_section-three_end### -->
+  </div>
+<!-- ###master_section-three_end### -->
+
+<!-- ###master_section-four_start### -->
+  <div class="cFORM_MASTER_SECTION_FOUR col-lg-6 col-md-6 col-sm-6 col-xs-12">
+<!-- ###master_section-four_start### -->
+
+<!-- ###master_section-four_end### -->
+  </div>
+<!-- ###master_section-four_end### -->
+
+<!-- ###master_section-five_start### -->
+  <div class="cFORM_MASTER_SECTION_FIVE col-lg-6 col-md-6 col-sm-6 col-xs-12">
+<!-- ###master_section-five_start### -->
+
+<!-- ###master_section-five_end### -->
+  </div>
+<!-- ###master_section-five_end### -->
+
+<!-- ###master_section-last_start### -->
+  <div class="cFORM_MASTER_SECTION_LAST col-lg-12 col-md-12 col-sm-12 col-xs-12">
+<!-- ###master_section-last_start### -->
+
+<!-- ###master_section-last_end### -->
+  </div>
+<!-- ###master_section-last_end### -->
+
+
+<!-- ###master_email-admin-start-plain-ALT-UND-NICHTMEHR-IN-GEBRAUCH### -->
+###LLL:admin_email_greetings###
+
+###LLL:admin_email_text###
+<!-- ###master_email-admin-start-plain-ALT-UND-NICHTMEHR-IN-GEBRAUCH### -->
+
+<!-- ###master_email-admin-end-plain-ALT-UND-NICHTMEHR-IN-GEBRAUCH### -->
+###LLL:admin_email_footer###
+
+###LLL:admin_email_textuell###
+<!-- ###master_email-admin-end-plain-ALT-UND-NICHTMEHR-IN-GEBRAUCH### -->
+
+
+<!-- ###master_email-admin-start-html### -->
+<table>
+<!-- ###master_email-admin-start-html### -->
+
+<!-- ###master_email-admin-end-html### -->
+</table>
+<!-- ###master_email-admin-end-html### -->
+
+
+<!-- ###master_email-admin-start-html-ALTE-VERSION### -->
+<p>###LLL:admin_email_greetings###</p>
+<br />
+<p><strong>###LLL:admin_email_text###</strong></p>
+<br />
+<table>
+<!-- ###master_email-admin-start-html-ALTE-VERSION### -->
+
+<!-- ###master_email-admin-end-html-ALTE-VERSION### -->
+</table>
+<br />
+<p>###LLL:admin_email_footer###</p>
+<br />
+<p>###LLL:admin_email_textuell###</p>
+<!-- ###master_email-admin-end-html-ALTE-VERSION### -->
+
+
+
+<!-- ###master_email-line-plain### -->
+###LLL:###fieldname###### ###value_###fieldname######
+<!-- ###master_email-line-plain### -->
+
+<!-- ###master_email-line-html### -->
+<tr>
+  <td valign="top"><strong>###LLL:###fieldname######</strong></td>
+  <td>###value_###fieldname######</td>
+</tr>
+<!-- ###master_email-line-html### -->
+
+
+
+
+<!-- ###master_email-user-start-html### -->
+<p>###LLL:user_email_greetings###</p>
+<br />
+<p>###LLL:user_email_text###</p>
+<br />
+<!-- ###master_email-user-start-html### -->
+
+<!-- ###master_email-user-end-html### -->
+<br />
+<p>###LLL:user_email_footer###</p>
+<br />
+<p>###LLL:user_email_textuell###</p>
+<!-- ###master_email-user-end-html### -->
+
+
+
+
+<!-- ###master_email-user-start-plain### -->
+###LLL:user_email_greetings###
+
+###LLL:user_email_text###
+
+<!-- ###master_email-user-start-plain### -->
+
+<!-- ###master_email-user-end-plain### -->
+
+###LLL:user_email_footer###
+
+###LLL:user_email_textuell###
+<!-- ###master_email-user-end-plain### -->
+
+
+
+<!-- ###master_email-user-start-html### -->
+<!--
+<p>###LLL:greetings### ###value_name###,</p>
+<br />
+<p>###LLL:email_user_text###</p>
+<br />
+<table>
+-->
+<!-- ###master_email-user-start-html### -->
+
+
+<!-- ###master_email-user-end-html### -->
+<!--
+</table>
+<br />
+<p>###LLL:email_user_footer###</p>
+-->
+<!-- ###master_email-user-end-html### -->
+
+
+
+<!-- ###master_email-user-start-plain### -->
+<!--
+###LLL:greetings### ###value_name###
+
+###LLL:email_user_text###
+-->
+<!-- ###master_email-user-start-plain### -->
+
+<!-- ###master_email-user-end-plain### -->
+<!--
+###LLL:email_user_footer###
+-->
+<!-- ###master_email-user-end-plain### -->

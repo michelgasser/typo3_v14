@@ -1,0 +1,45 @@
+<f:layout name="bewerbungsfit" />
+
+<f:section name="header">
+  <f:cObject typoscriptObjectPath="obj.logo" />
+</f:section>
+
+<f:section name="top_nav">
+        <input type="checkbox" id="navbar-toggle-cbox">
+        <div class="navbar-header">
+          <label for="navbar-toggle-cbox" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+            <span class="sr-only">Toggle navigation</span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </label>
+          <a class="navbar-brand" href="/" title="Bewerbungs Fit">
+            <font color="#003399">Be</font><font color="#6699ff">werbung</font><font color="#ffff00">s</font><font color="#ff9900">Fit</font>
+          </a>
+        </div>
+        <div id="navbar" class="collapse navbar-collapse">
+          <ul class="nav big navbar-nav navbar-right">
+            <f:cObject typoscriptObjectPath="obj.navbar" />
+          </ul>
+        </div>
+</f:section>
+
+<f:section name="center">
+  {center -> f:format.raw()}
+</f:section>
+
+<f:section name="top">
+  {top -> f:format.raw()}
+</f:section>
+
+<f:section name="left">
+  {left -> f:format.raw()}
+</f:section>
+
+<f:section name="right">
+  {right -> f:format.raw()}
+</f:section>
+
+<f:section name="footer">
+  {footer -> f:format.raw()}
+</f:section>

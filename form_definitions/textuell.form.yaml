@@ -1,0 +1,312 @@
+
+renderingOptions:
+  submitButtonLabel: Absenden
+type: Form
+identifier: textuell_v1
+label: textuell
+prototypeName: standard
+finishers:
+  -
+    options:
+      subject: 'Ihre Anfrage bei textuell.ch'
+      senderAddress: textuell@bluewin.ch
+      senderName: textuell
+      format: html
+      attachUploads: false
+      recipients:
+        '{email-1}': '{text-1}'
+      addHtmlPart: false
+      replyToRecipients:
+        textuell@bluewin.ch: textuell
+    identifier: EmailToSender
+  -
+    options:
+      subject: Kontaktaufnahme
+      senderAddress: '{email-1}'
+      senderName: '{text-1}'
+      format: plaintext
+      attachUploads: true
+      translation:
+        language: default
+      recipients:
+        textuell@bluewin.ch: textuell.ch
+      title: ''
+      useFluidEmail: false
+      addHtmlPart: false
+    identifier: EmailToReceiver
+  -
+    options:
+      message: "Besten Dank für Ihr Interesse.\n\nIhre Anfrage wird so schnell wie möglich bearbeitet."
+      contentElementUid: ''
+    identifier: Confirmation
+renderables:
+  -
+    renderingOptions:
+      previousButtonLabel: 'Previous step'
+      nextButtonLabel: 'Next step'
+    type: Page
+    identifier: page-1
+    label: ' '
+    renderables:
+      -
+        type: GridRow
+        identifier: gridrow-1
+        label: 'Grid: Row'
+        renderables:
+          -
+            type: Fieldset
+            identifier: fieldset-2
+            label: 'Anfrage Steller'
+            renderables:
+              -
+                defaultValue: ''
+                type: Text
+                identifier: text-1
+                label: Name
+                properties:
+                  elementDescription: ''
+                  fluidAdditionalAttributes:
+                    required: required
+                    minlength: '2'
+                    maxlength: '400'
+                  validationErrorMessages:
+                    -
+                      code: 1221560910
+                      message: 'Bitte geben Sie Ihren Namen an.'
+                    -
+                      code: 1221560718
+                      message: 'Bitte geben Sie Ihren Namen an.'
+                    -
+                      code: 1347992400
+                      message: 'Bitte geben Sie Ihren Namen an.'
+                    -
+                      code: 1347992453
+                      message: 'Bitte geben Sie Ihren Namen an.'
+                    -
+                      code: 1238110957
+                      message: 'Die Eingabe muss 2-400 Zeichen habe.'
+                    -
+                      code: 1269883975
+                      message: 'Die Eingabe muss 2-400 Zeichen habe.'
+                    -
+                      code: 1428504122
+                      message: 'Die Eingabe muss 2-400 Zeichen habe.'
+                    -
+                      code: 1238108068
+                      message: 'Die Eingabe muss 2-400 Zeichen habe.'
+                    -
+                      code: 1238108069
+                      message: 'Die Eingabe muss 2-400 Zeichen habe.'
+                validators:
+                  -
+                    identifier: NotEmpty
+                  -
+                    options:
+                      minimum: '2'
+                      maximum: '400'
+                    identifier: StringLength
+              -
+                defaultValue: ''
+                type: Text
+                identifier: text-2
+                label: 'Institution / Firma'
+                properties:
+                  fluidAdditionalAttributes:
+                    minlength: '2'
+                    maxlength: '400'
+                  validationErrorMessages:
+                    -
+                      code: 1238110957
+                      message: 'Die Eingabe muss 2-400 Zeichen habe.'
+                    -
+                      code: 1269883975
+                      message: 'Die Eingabe muss 2-400 Zeichen habe.'
+                    -
+                      code: 1428504122
+                      message: 'Die Eingabe muss 2-400 Zeichen habe.'
+                    -
+                      code: 1238108068
+                      message: 'Die Eingabe muss 2-400 Zeichen habe.'
+                    -
+                      code: 1238108069
+                      message: 'Die Eingabe muss 2-400 Zeichen habe.'
+                validators:
+                  -
+                    options:
+                      minimum: '2'
+                      maximum: '400'
+                    identifier: StringLength
+              -
+                defaultValue: ''
+                type: Text
+                identifier: text-3
+                label: 'Disziplin / Fachbereich'
+                properties:
+                  fluidAdditionalAttributes:
+                    required: required
+                    minlength: '2'
+                    maxlength: '400'
+                  validationErrorMessages:
+                    -
+                      code: 1238110957
+                      message: 'Die Eingabe muss 2-400 Zeichen habe.'
+                    -
+                      code: 1269883975
+                      message: 'Die Eingabe muss 2-400 Zeichen habe.'
+                    -
+                      code: 1428504122
+                      message: 'Die Eingabe muss 2-400 Zeichen habe.'
+                    -
+                      code: 1238108068
+                      message: 'Die Eingabe muss 2-400 Zeichen habe.'
+                    -
+                      code: 1238108069
+                      message: 'Die Eingabe muss 2-400 Zeichen habe.'
+                    -
+                      code: 1221560910
+                      message: 'Bitte geben Sie Ihre Disziplin an.'
+                    -
+                      code: 1221560718
+                      message: 'Bitte geben Sie Ihre Disziplin an.'
+                    -
+                      code: 1347992400
+                      message: 'Bitte geben Sie Ihre Disziplin an.'
+                    -
+                      code: 1347992453
+                      message: 'Bitte geben Sie Ihre Disziplin an.'
+                validators:
+                  -
+                    identifier: NotEmpty
+                  -
+                    options:
+                      minimum: '2'
+                      maximum: '400'
+                    identifier: StringLength
+              -
+                defaultValue: ''
+                type: Email
+                identifier: email-1
+                label: E-Mail-Adresse
+                properties:
+                  fluidAdditionalAttributes:
+                    required: required
+                  validationErrorMessages:
+                    -
+                      code: 1221559976
+                      message: 'Die Eingabe entspricht nicht dem E-Mail-Format.'
+                    -
+                      code: 1221560910
+                      message: 'Bitte geben sie ihre E-Mail-Adresse an.'
+                    -
+                      code: 1221560718
+                      message: 'Bitte geben sie ihre E-Mail-Adresse an.'
+                    -
+                      code: 1347992400
+                      message: 'Bitte geben sie ihre E-Mail-Adresse an.'
+                    -
+                      code: 1347992453
+                      message: 'Bitte geben sie ihre E-Mail-Adresse an.'
+                validators:
+                  -
+                    identifier: EmailAddress
+                  -
+                    identifier: NotEmpty
+              -
+                defaultValue: ''
+                type: Textarea
+                identifier: textarea-1
+                label: Bemerkungen
+                properties:
+                  fluidAdditionalAttributes:
+                    minlength: '2'
+                    maxlength: '600'
+                  validationErrorMessages:
+                    -
+                      code: 1238110957
+                      message: 'Die Eingabe muss 2-600 Zeichen habe.'
+                    -
+                      code: 1269883975
+                      message: 'Die Eingabe muss 2-600 Zeichen habe.'
+                    -
+                      code: 1428504122
+                      message: 'Die Eingabe muss 2-600 Zeichen habe.'
+                    -
+                      code: 1238108068
+                      message: 'Die Eingabe muss 2-600 Zeichen habe.'
+                    -
+                      code: 1238108069
+                      message: 'Die Eingabe muss 2-600 Zeichen habe.'
+                validators:
+                  -
+                    options:
+                      minimum: '2'
+                      maximum: '600'
+                    identifier: StringLength
+          -
+            type: Fieldset
+            identifier: fieldset-1
+            label: 'Anfrage Details'
+            renderables:
+              -
+                type: GridRow
+                identifier: gridrow-2
+                label: 'Grid: Row'
+                renderables:
+                  -
+                    properties:
+                      options:
+                        Korrektorat: Korrektorat
+                        Lektorat: Lektorat
+                        Übersetzung: Übersetzung
+                        Sprachberatung: Sprachberatung
+                        Schreibcoaching: Schreibcoaching
+                        Tarifliste: Tarifliste
+                        andere: andere
+                      validationErrorMessages:
+                        -
+                          code: 1221560910
+                          message: 'Bitte wählen Sie die gewünschten Dienste.'
+                        -
+                          code: 1221560718
+                          message: 'Bitte wählen Sie die gewünschten Dienste.'
+                        -
+                          code: 1347992400
+                          message: 'Bitte wählen Sie die gewünschten Dienste.'
+                        -
+                          code: 1347992453
+                          message: 'Bitte wählen Sie die gewünschten Dienste.'
+                    type: MultiCheckbox
+                    identifier: multicheckbox-1
+                    label: Anfrage
+                    validators:
+                      -
+                        identifier: NotEmpty
+                  -
+                    properties:
+                      options:
+                        'weniger als 10 Seiten': '< 10 Seiten'
+                        'weniger als 20 Seiten': '< 20 Seiten'
+                        'weniger als 50 Seiten': '< 50 Seiten'
+                        'weniger als 100 Seiten': '< 100 Seiten'
+                        'mehr als 100 Seiten': '> 100 Seiten'
+                        'mehr als 200 Seiten': '> 200 Seiten'
+                    type: RadioButton
+                    identifier: radiobutton-1
+                    label: 'Anzahl Seiten'
+              -
+                properties:
+                  saveToFileMount: '1:/user_upload/'
+                  allowedMimeTypes:
+                    - application/msword
+                    - application/vnd.openxmlformats-officedocument.wordprocessingml.document
+                    - application/pdf
+                  elementDescription: 'Max. Dokumentgrösse: 5.00 MB'
+                type: FileUpload
+                identifier: fileupload-1
+                label: 'Dokument (pdf, doc, docx)'
+                validators:
+                  -
+                    options:
+                      minimum: 0B
+                      maximum: 10M
+                    identifier: FileSize

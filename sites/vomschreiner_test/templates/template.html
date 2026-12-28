@@ -1,0 +1,77 @@
+<f:layout name="vomschreiner" />
+
+<f:section name="header">
+  <f:cObject typoscriptObjectPath="obj.logo" />
+</f:section>
+
+<f:section name="top_nav_old">
+    <div class="cLOGO">
+      <a href="/" target="_self">
+        <f:cObject typoscriptObjectPath="obj.logo" />
+      </a>
+    </div>
+    <f:cObject typoscriptObjectPath="obj.navbar" />
+</f:section>
+
+<f:section name="low_nav_old">
+  <ul>
+    <li>
+  <f:cObject typoscriptObjectPath="obj.menu_2_row_1" />
+    </li>
+    <li>
+  <f:cObject typoscriptObjectPath="obj.menu_2_row_2" />
+    </li>
+    <li>
+  <f:cObject typoscriptObjectPath="obj.menu_2_row_3" />
+    </li>
+    <li>
+  <f:cObject typoscriptObjectPath="obj.menu_2_row_4" />
+    </li>
+  </ul>
+</f:section>
+
+<f:section name="image_slider">
+    <div class="theme-default">
+      <f:cObject typoscriptObjectPath="obj.slider_images" />
+    </div>
+</f:section>
+
+<f:section name="top_nav">
+        <div class="navbar-header">
+          <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+            <span class="sr-only">Toggle navigation</span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </button>
+          <a class="navbar-brand" href="/">
+             <f:cObject typoscriptObjectPath="obj.logo" />
+          </a>
+        </div>
+        <div id="navbar" class="collapse navbar-collapse">
+          <ul class="nav navbar-nav navbar-right">
+            <f:cObject typoscriptObjectPath="obj.navbar" />
+          </ul>
+        </div>
+</f:section>
+
+
+<f:section name="center">
+  {center -> f:format.raw()}
+</f:section>
+
+<f:section name="top">
+  {top -> f:format.raw()}
+</f:section>
+
+<f:section name="left">
+  {left -> f:format.raw()}
+</f:section>
+
+<f:section name="right">
+  {right -> f:format.raw()}
+</f:section>
+
+<f:section name="footer">
+  {footer -> f:format.raw()}
+</f:section>

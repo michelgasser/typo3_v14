@@ -1,0 +1,321 @@
+
+@font-face {
+  font-family: 'Droid Sans Mono';
+  src: url('../fonts/DroidSansMono.eot');
+  src: url('../fonts/DroidSansMono.eot');
+  src: local('Droid Sans Mono'), local('DroidSansMono'), url('../fonts/DroidSansMono.eot') format('embedded-opentype'), url('../fonts/DroidSansMono.ttf') format('truetype'), url('../fonts/DroidSansMono.woff') format('woff'), url('../fonts/DroidSansMono.svg') format('svg');
+  /*font-weight: normal;*/
+  /*font-style: normal;*/
+}
+
+
+/*
+Bei mehreren Angaben werden die Angaben intern nach der angenommenen Reihenfolge für 1=oben, 2=rechts, 3=unten, 4=links interpretiert.
+Zwei Angaben bedeuten: die erste Angabe bedeutet den Abstand für oben und unten, die zweite den Abstand für rechts und links.
+Drei Angaben bedeuten: die erste Angabe bedeutet den Abstand für oben, die zweite den Abstand für rechts und links und die dritte den Abstand für unten.
+Vier Angaben bedeuten: die erste Angabe bedeutet den Abstand für oben, die zweite den Abstand für rechts, die dritte den Abstand für unten und die vierte den Abstand für links
+*/
+
+body,span,p,div,font,ul,ol,li,form,a,blockquote,i,b
+{
+  font-family      : verdana, arial, sans-serif;
+  font-size        :   15px                  ;
+  line-height      :    1.5em                ;
+  /*font-size        :    1em                  ;*/
+  color            : #ffffff                 ;
+  text-align       : left                    ;
+  text-decoration  : none                    ;
+}
+
+
+input
+{
+/*
+  font-family      : 'Droid Sans Mono', sans-serif;
+  font-size        :  12px                   ;
+*/
+  color            : #000000                 ;
+}
+
+/*
+html
+{
+  background       : url(../images/Hintergrund_01_sw_q_dunke3.jpg) center center no-repeat fixed;
+  -webkit-background-size: cover             ;
+  -moz-background-size: cover                ;
+  -o-background-size: cover                  ;
+  background-size  : cover                   ;
+}
+*/
+body
+{
+  min-width        :  980px                  ;
+  color            : #FFFFFF                 ;
+  margin           :    0                    ;
+  padding          :    0                    ;
+  line-height      :   19px                  ;
+}
+/*
+img
+{
+  border           : 0                       ;
+}
+*/
+a
+{
+  color            : #808080                 ;
+  /*text-decoration  :underline                ;*/
+  text-decoration  : none                    ;
+}
+a:hover
+{
+  color            : #808080                 ;
+  text-decoration  : none                    ;
+}
+a:focus
+{
+  color            : #FFFFFF                 ;
+  outline          : 0                       ;
+}
+a:active
+{
+  color            : #FFFFFF                 ;
+}
+a:hover img
+{
+  position         : relative                ;
+}
+
+
+/* ======================================================================================= */
+
+
+h1
+{
+  font-family      : 'Droid Sans Mono', 'Lucida Console', 'Monaco', sans-serif;
+  font-size        :   27px                  ;
+  color            : #ffffff                 ;
+  padding          :    0     0     5px   0  ;
+}
+h1 i
+{
+  font-family      : 'Droid Sans Mono', 'Lucida Console', 'Monaco', sans-serif;
+  font-size        :   27px                  ;
+  color            : #ffffff                 ;
+  padding          :    0px   0px   5px  10px;
+}
+h2
+{
+  font-size        :   15px                  ;
+  color            : #ffffff                 ;
+  /*font-weight      : bold                    ;*/
+  /*padding          :    0     0     2px   0  ;*/
+}  
+/*
+h3
+{
+  font-weight      : normal                  ;
+  font-weight      : bold                    ;
+  line-height      :    1.25                 ;
+  line-height      :   29px                  ;
+}
+h4
+{
+}
+h5
+{
+}
+h6
+{
+}
+*/
+
+
+/* ======================================================================================= */
+
+
+.cPAGE_HEADER
+{
+  width            :  100%                   ;
+  background       : url(../images/Logo_definitiv_05_80_linie.png) repeat-x;
+  z-index          :    4                    ;
+  height           : auto                    ;
+  /*position         : fixed                   ;*/
+  position         : absolute                ;
+  /*position         : relative                ;*/
+  /*z-index          : 1000                    ;*/
+}
+
+.cBACKGROUND
+{
+  width            :  100%                   ;
+  height           : auto                    ;
+  position         : fixed                   ;
+  bottom           :    0                    ;
+  z-index          :    0                    ;
+}
+
+.cSTRETCH
+{
+  width            :  100%                   ;
+  height           : auto                    ;
+}
+
+
+.cMAIN
+{
+  width            :  940px                  ;
+  margin           :    0  auto              ;
+  padding          :    0     0              ;
+  position         : relative                ;
+  z-index          :    9                    ;
+}
+
+
+.cLOGOandMENU
+{
+  height           :  120px                  ;
+}
+
+.cLOGO
+{
+  position         : absolute                ;
+  width            :  200px                  ;
+  height           :   80px                  ;
+  margin-left      :   25px                  ;
+  display          : block                   ;
+  float            : left                    ;
+  z-index          :    2                    ;
+}
+
+.cLOGO img.print_logo,
+.cLOGO img.print_linie
+{
+  /*display          : none                    ;*/
+   position         : absolute                ;
+  /*z-index          :    0                    ;*/
+  top              : -1000px                 ;
+  left             : -9000px                 ;
+}
+
+.cLOGO ul
+{
+  position         : absolute                ;
+  top              : -1000px                 ;
+  left             : -9000px                 ;
+}
+.cLOGO ul li
+{
+  float            : left                    ;
+  display          : block                   ;
+}
+
+/* ======================================================================================= */
+
+
+.cMENU1
+{
+  float            : left                    ;
+  margin-top       :   20px                  ;
+  margin-left      :  200px                  ;
+  width            :  750px                  ;
+  /*border           : solid 1px #ffffff       ;*/
+}
+.cMENU1 ul li
+{
+  float            : left                    ;
+  padding          :    0px  25px  20px   0px;
+  display          : block                   ;
+}
+.cMENU1 ul li a
+{
+  font-family      : 'Droid Sans Mono', 'Lucida Console', 'Monaco', sans-serif;
+  font-weight      : bold                    ;
+  color            : #808080                 ;
+  text-decoration  : none                    ;
+  text-transform   : uppercase               ;
+  padding          :    0px   5px   0px   5px;
+  height           :   42px                  ;
+  line-height      :   42px                  ;
+  /*border           : solid 1px #000000       ;*/
+}
+.cMENU1 ul li.cMENU1_ACT a,
+.cMENU1 ul li:hover a,
+.cMENU1 ul li a:hover
+{
+  color            : #FFFFFF                 ;
+}
+.cMENU1 ul:hover li a,
+.cMENU1 ul:hover li.cMENU1_ACT a
+{
+  color            : #808080                 ; 
+}
+.cMENU1 ul:hover li:hover a,
+.cMENU1 ul:hover li a:hover
+{
+  color            : #FFFFFF                 ;
+}
+
+
+/* ======================================================================================= */
+
+
+.cTEXT
+{
+  /*float            : left                    ;*/
+  padding          :   20px  25px  20px  25px;
+  /*padding          :   22px  12px  22px  20px;*/
+  margin           :   60px   0px   0px   0px;
+  background       : url(http://textuell.ch/fileadmin/template/textuell/images/breadcum_BG.png) repeat;
+}
+.cTEXT_TARIFGRUPPEN li
+{
+  list-style-type  : none                    ;
+}
+.cTEXT_TARIFGRUPPEN li ul li
+{
+  list-style-type  : square                  ;
+}
+.cTEXT_AGB_DATE
+{
+  font-family      : verdana, arial, sans-serif;
+  font-size        :   15px                  ;
+  line-height      :    1.5em                ;
+  /*font-size        :  1em                    ;*/
+  color            : #ffffff                 ;
+  text-align       : right                   ;
+  width            :  100%                   ;
+}
+
+
+/* ======================================================================================= */
+
+
+img.nopadding {
+  border           : none                    ;
+  padding          :    0em   0em   0em   0em;
+}
+
+
+/* ======================================================================================= */
+
+
+.cIntroBigTexte
+{
+  font-family      : 'Droid Sans Mono', 'Lucida Console', 'Monaco', sans-serif;
+  font-size        :    3em                  ;
+  font-weight      : bold                    ;
+  overflow         : hidden                  ;
+  text-decoration  : none                    ;
+  line-height      :    2                    ;
+}
+.cIntro
+{
+  overflow         : visible                 ;
+  white-space      : nowrap                  ;
+}
+.cIntro a
+{
+  text-decoration  : none                    ;
+  overflow         : hidden                  ;
+}
